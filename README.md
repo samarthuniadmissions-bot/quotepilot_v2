@@ -23,6 +23,31 @@ Use Node.js `>=22.13.0`.
 
 See [V2_PRODUCTION_READINESS_PLAN.md](./V2_PRODUCTION_READINESS_PLAN.md) for the verified baseline, implementation phases, security principles and release acceptance criteria.
 
+## Working V2 CSV comparison
+
+The new-analysis workflow now supports a deterministic local CSV comparison. Upload a CSV (maximum 5 MB) with these required columns:
+
+```csv
+supplier,item,quantity,unit_price,tax_percent,freight
+Supplier A,Control panel,2,42000,18,2500
+Supplier B,Control panel,2,39500,18,3200
+```
+
+- Required: `supplier`, `item`, `quantity`, `unit_price`
+- Optional: `tax_percent`, `freight`
+- Tax is applied to quantity × unit price; freight is added per row.
+- Results rank suppliers by the sum of their uploaded rows and flag item names missing from a supplier's submission.
+- The source file is read locally in the browser and is not uploaded to a server.
+- Export produces a comparison CSV.
+
+This is a transparent first working comparison engine, not PDF/XLSX extraction, AI interpretation, product-specification matching or a complete landed-cost procurement decision. Verify that items and quantities are genuinely comparable.
+
+Run focused tests with:
+
+```bash
+node --test tests/quotation-csv.test.mjs
+```
+
 ## Critical limitations
 
 - Authentication is not connected to a production identity provider.
