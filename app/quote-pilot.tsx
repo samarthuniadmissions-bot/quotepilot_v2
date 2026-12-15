@@ -96,8 +96,8 @@ function NewAnalysis({go,onSave}:{go:(s:string)=>void;onSave:(a:Analysis)=>void}
 }
 
 function Results({go,analysisId}:{go:(s:string)=>void;analysisId:string}){
-  if(analysisId.startsWith("csv-"))return <SavedCsvResults go={go} analysisId={analysisId}/>;
   const [q,setQ]=useState("");
+  if(analysisId.startsWith("csv-"))return <SavedCsvResults go={go} analysisId={analysisId}/>;
   const rows=[["415V MCCB Panel 800A","24 units","₹4,860","₹4,620","₹5,180","₹4,620","+12.1%","Exact match"],["Copper busbar 50×6mm","180 kg","₹780","₹745","₹810","₹745","+8.7%","Exact match"],["Digital power meter","12 units","₹18,400","₹17,950","₹19,200","₹17,950","+7.0%","Warranty differs"],["Installation & freight","1 lot","Included","Included","Not specified","Included","—","Verify C"]];
   const filtered=rows.filter(r=>r.join(" ").toLowerCase().includes(q.toLowerCase()));
   const download=(type:string)=>{const body=type==="Excel"?"QuotePilot demo export\nItem,Supplier A,Supplier B,Supplier C\n"+rows.map(r=>r.slice(0,5).join(",")).join("\n"):"QuotePilot — Electrical Equipment\n\nLowest comparable total: ₹12,68,400\nPotential price difference: ₹1,86,200\n\nThis is a demo report.";const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([body],{type:"text/plain"}));a.download=`quotepilot-demo-report.${type==="Excel"?"csv":"txt"}`;a.click();URL.revokeObjectURL(a.href);};
