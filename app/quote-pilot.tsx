@@ -63,7 +63,7 @@ function NewAnalysis({go,onSave}:{go:(s:string)=>void;onSave:(a:Analysis)=>void}
     catch(e){setError(e instanceof Error?e.message:"Could not read this CSV file.");}
   };
   const sample=()=>{
-    const csv="supplier,item,quantity,unit_price,tax_percent,freight\\nApex Controls,Control panel,2,42000,18,2500\\nApex Controls,Copper cable,100,180,18,800\\nBrightline Systems,Control panel,2,39500,18,3200\\nBrightline Systems,Copper cable,100,175,18,1000\\nCoreVolt Industries,Control panel,2,41000,18,0";
+    const csv="supplier,item,quantity,unit_price,tax_percent,freight\nApex Controls,Control panel,2,42000,18,2500\nApex Controls,Copper cable,100,180,18,800\nBrightline Systems,Control panel,2,39500,18,3200\nBrightline Systems,Copper cable,100,175,18,1000\nCoreVolt Industries,Control panel,2,41000,18,0";
     try{const parsed=parseQuotationCsv(csv);setRows(parsed);setSuppliers(compareSupplierQuotes(parsed));setFileName("sample-quotations.csv");setError("");setStep(2);setSaved(false);}
     catch(e){setError(e instanceof Error?e.message:"Could not load sample data.");}
   };
@@ -75,7 +75,7 @@ function NewAnalysis({go,onSave}:{go:(s:string)=>void;onSave:(a:Analysis)=>void}
   };
   const exportCsv=()=>{
     const lines=[["Supplier","Total","Line items","Missing items"],...suppliers.map(s=>[s.supplier,s.total.toFixed(2),String(s.itemCount),s.missingItems.join("; ")])];
-    const csv=lines.map(line=>line.map(cell=>'"'+String(cell).replace(/"/g,'""')+'"').join(",")).join("\\n");
+    const csv=lines.map(line=>line.map(cell=>'"'+String(cell).replace(/"/g,'""')+'"').join(",")).join("\n");
     const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
     const link=document.createElement("a");link.href=url;link.download="quotepilot-comparison.csv";link.click();URL.revokeObjectURL(url);
   };
