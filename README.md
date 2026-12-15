@@ -1,17 +1,14 @@
-# QuotePilot
+# QuotePilot V2
 
-QuotePilot is a responsive procurement comparison prototype for turning supplier quotations into a clear shortlist. The current build is intentionally transparent: it runs in local demo mode with a fictional electrical-equipment dataset, while the UI and data model are ready for server-side extraction and persistence.
+QuotePilot V2 is the next development copy of the QuotePilot supplier quotation comparison prototype.
 
-## What works immediately
+> **Current status: prototype / local demo.** The application is not yet a production procurement SaaS. Do not use it for live purchasing decisions or upload confidential supplier documents until production authentication, private storage, server-side extraction, access controls and operational safeguards have been implemented and tested.
 
-- Marketing homepage, pricing, login, signup, dashboard, history, suppliers, settings, new-analysis workflow, and results routes.
-- Sample quotation dataset with demo-only labels.
-- Multi-step intake with validation, sample data loading, file add/remove, and comparison-factor selection.
-- Searchable analysis history and searchable result table.
-- Conditional recommendations, missing-cost warnings, specification mismatch notes, and item-detail feedback.
-- Local persistence for saved demo analyses.
-- Plain-text PDF/Excel export placeholders that can be replaced by server report generation.
-- Responsive desktop/tablet/mobile layouts with mobile navigation.
+## What is included in this repository
+
+This repository is copied from the original `samarthuniadmissions-bot/QuotePilot` project. The original repository is preserved separately.
+
+The current UI includes marketing, pricing, login/signup, dashboard, history, suppliers, settings, new-analysis workflow and results routes. It uses a fictional electrical-equipment dataset and browser-local demo persistence. File selection and report exports are prototype interactions, not production document processing or PDF/XLSX generation.
 
 ## Run locally
 
@@ -20,25 +17,30 @@ npm install
 npm run dev
 ```
 
-The starter uses vinext. On Windows, if the `WRANGLER_LOG_PATH=...` npm script syntax is not recognized by the shell, run `npx vinext dev` or `npx vinext build` directly.
+Use Node.js `>=22.13.0`.
 
-## Production integration points
+## Production-readiness plan
 
-The UI currently does not claim that uploaded files were analyzed by a live AI service. To connect production processing:
+See [V2_PRODUCTION_READINESS_PLAN.md](./V2_PRODUCTION_READINESS_PLAN.md) for the verified baseline, implementation phases, security principles and release acceptance criteria.
 
-1. Add Supabase Auth or Sites identity enforcement for workspace membership.
-2. Store source documents in private R2/Supabase Storage.
-3. Add a server-side document extraction endpoint for PDF text/OCR and spreadsheets.
-4. Send extracted content to a server-side model provider, validate structured JSON, and calculate totals deterministically.
-5. Persist the entities in `db/schema.sql`, then replace the demo state in `app/quote-pilot.tsx` with API calls.
-6. Generate real PDF and XLSX reports server-side and keep the disclaimer/source references in every report.
+## Critical limitations
 
-No API keys are required for the demo and no uploaded document is sent to an external service by this prototype.
+- Authentication is not connected to a production identity provider.
+- The browser-side trial ledger is not an entitlement or security boundary.
+- Uploaded filenames are shown in the UI, but files are not processed by a production backend.
+- Comparison values and recommendations are illustrative demo logic.
+- Analysis persistence uses browser localStorage.
+- PDF and Excel exports are placeholders.
+- No production AI extraction, payment gateway, webhook handling or server-side subscription enforcement is connected.
 
-## Demo trial policy
+Do not describe these features as production-ready until implemented and verified.
 
-The local demo keeps a small browser-side trial ledger keyed by normalized email address. One email can create one demo workspace; a repeat attempt is sent to the pricing page. This is useful for evaluating the workflow, but it is not a security boundary because browser storage can be cleared. Production enforcement should move the ledger to a server-side `trial_entitlements` table keyed by verified user ID/email, with authentication and rate limiting.
+## Development principles
 
-## Data model
-
-`db/schema.sql` contains the suggested workspace, analysis, supplier, quotation item, finding, and correction tables. Keep uploaded files private and scope every query to a workspace membership.
+- Keep the original repository unchanged.
+- Work on the `production-readiness` branch in this V2 repository.
+- Never commit API keys, payment secrets or customer documents.
+- Enforce workspace access on the server and in database policies.
+- Use deterministic backend calculations for financial totals.
+- Require human review for uncertain extraction or product matching.
+- Test payment flows in gateway test mode before any live activation.
