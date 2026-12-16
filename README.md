@@ -1,6 +1,6 @@
 # QuotePilot V2
 
-QuotePilot V2 is the next development copy of the QuotePilot supplier quotation comparison prototype.
+QuotePilot helps purchasing teams bring supplier quotes into one clear comparison, understand what each offer includes, and make better-informed buying decisions. V2 is an actively developed prototype of that workflow.
 
 > **Current status: prototype / local demo.** The application is not yet a production procurement SaaS. Do not use it for live purchasing decisions or upload confidential supplier documents until production authentication, private storage, server-side extraction, access controls and operational safeguards have been implemented and tested.
 
@@ -8,7 +8,7 @@ QuotePilot V2 is the next development copy of the QuotePilot supplier quotation 
 
 This repository is copied from the original `samarthuniadmissions-bot/QuotePilot` project. The original repository is preserved separately.
 
-The current UI includes marketing, pricing, login/signup, dashboard, history, suppliers, settings, new-analysis workflow and results routes. It uses a fictional electrical-equipment dataset and browser-local demo persistence. File selection and report exports are prototype interactions, not production document processing or PDF/XLSX generation.
+The product idea is simple: bring supplier quotes together, check the details that affect the real cost, compare what each supplier has actually submitted, and keep a clear record for the final decision. The UI includes a guided comparison flow, dashboard, history, supplier list and workspace preferences. Sample figures are fictional and clearly labelled.
 
 ## Run locally
 
@@ -23,7 +23,7 @@ Use Node.js `>=22.13.0`.
 
 See [V2_PRODUCTION_READINESS_PLAN.md](./V2_PRODUCTION_READINESS_PLAN.md) for the verified baseline, implementation phases, security principles and release acceptance criteria.
 
-## Working V2 CSV comparison
+## The current workflow\n\n1. **Name the comparison** and choose the currency.\n2. **Add supplier prices** using the downloadable CSV template or try the built-in sample.\n3. **Review the comparison** to see each supplier's submitted total, line-item arithmetic and item names that are missing from a supplier's submission.\n4. **Check the original quotes** before deciding. The tool does not establish that products are equivalent or that each supplier has included every cost.\n\nThe marketing site distinguishes the current CSV demo from planned capabilities such as PDF/Excel import, AI-assisted extraction, product matching and shared approvals.\n\n## Working V2 CSV comparison
 
 The new-analysis workflow now supports a deterministic local CSV comparison. Upload a CSV (maximum 5 MB) with these required columns:
 
