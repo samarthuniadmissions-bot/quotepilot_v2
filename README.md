@@ -23,7 +23,16 @@ Use Node.js `>=22.13.0`.
 
 See [V2_PRODUCTION_READINESS_PLAN.md](./V2_PRODUCTION_READINESS_PLAN.md) for the verified baseline, implementation phases, security principles and release acceptance criteria.
 
-## The current workflow\n\n1. **Name the comparison** and choose the currency.\n2. **Add supplier prices** using the downloadable CSV template or try the built-in sample.\n3. **Review the comparison** to see each supplier's submitted total, line-item arithmetic and item names that are missing from a supplier's submission.\n4. **Check the original quotes** before deciding. The tool does not establish that products are equivalent or that each supplier has included every cost.\n\nThe marketing site distinguishes the current CSV demo from planned capabilities such as PDF/Excel import, AI-assisted extraction, product matching and shared approvals.\n\n## Working V2 CSV comparison
+## The current workflow
+
+1. **Name the comparison** and choose the currency.
+2. **Add supplier prices** using the downloadable CSV template or try the built-in sample.
+3. **Review the comparison** to see each supplier's submitted total, line-item arithmetic and item names that are missing from a supplier's submission.
+4. **Check the original quotes** before deciding. The tool does not establish that products are equivalent or that each supplier has included every cost.
+
+The marketing site distinguishes the current CSV demo from planned capabilities such as PDF/Excel import, AI-assisted extraction, product matching and shared approvals.
+
+## Working V2 CSV comparison
 
 The new-analysis workflow now supports a deterministic local CSV comparison. Upload a CSV (maximum 5 MB) with these required columns:
 
