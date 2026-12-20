@@ -25,6 +25,7 @@ export default function QuotePilot(){
   useEffect(()=>{document.documentElement.dataset.theme=theme;localStorage.setItem("quotepilot-theme",theme)},[theme]);
   useEffect(()=>{ const saved=localStorage.getItem("quotepilot-analyses"); if(saved) setAnalyses(JSON.parse(saved)); },[]);
   useEffect(()=>{ if(toast){const t=setTimeout(()=>setToast(""),2800);return()=>clearTimeout(t)}},[toast]);
+  useEffect(()=>{const nodes=document.querySelectorAll(".marketing .section-heading,.marketing .problem-card,.marketing .step,.marketing .use-case,.marketing .pricing-grid,.app-layout .kpi,.app-layout .panel,.app-layout .content-head");if(!("IntersectionObserver" in window)){nodes.forEach(n=>n.classList.add("motion-in"));return;}const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("motion-in");observer.unobserve(entry.target)}}),{threshold:.12,rootMargin:"0px 0px -36px 0px"});nodes.forEach(n=>{n.classList.add("motion-pending");observer.observe(n)});return()=>observer.disconnect()},[path]);
   const go=(to:string)=>{history.pushState({},"",`/quotepilot_v2${to}`);setPath(to);window.scrollTo(0,0)};
   useEffect(()=>{const on=()=>setPath(location.pathname.replace(/^\/quotepilot_v2(?=\/|$)/,"")||"/");addEventListener("popstate",on);return()=>removeEventListener("popstate",on)},[]);
   if(loading)return <div className="qp-preloader"><div className="qp-loader-mark">Q</div><span>QuotePilot</span><i/></div>;
