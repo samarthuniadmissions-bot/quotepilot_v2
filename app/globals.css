@@ -326,3 +326,45 @@ h1,h2,h3,.brand,.button,.content-head h1,.result-head h1,.preview-title,.analysi
 .preferences-intro{display:flex;align-items:center;gap:13px;margin-bottom:25px}.preferences-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:#edf3ff;color:#4777c7;font-size:20px}.preferences-intro h2{font-size:17px;letter-spacing:-.035em;margin:0 0 4px}.preferences-intro p{font-size:12px;color:#7d8796;margin:0}
 .preference-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.preference-field{display:flex;flex-direction:column;gap:8px}.preference-field label{font-size:11px;font-weight:700;color:#667286}.preference-field select{appearance:none;width:100%;height:48px;border:1px solid #e4e9f0;border-radius:12px;background:#fff;color:#25334a;padding:0 38px 0 14px;font-size:13px;font-weight:650;outline:none;box-shadow:0 2px 5px rgba(20,35,60,.025);background-image:linear-gradient(45deg,transparent 50%,#8290a4 50%),linear-gradient(135deg,#8290a4 50%,transparent 50%);background-position:calc(100% - 17px) 20px,calc(100% - 12px) 20px;background-size:5px 5px,5px 5px;background-repeat:no-repeat;cursor:pointer;transition:border-color .18s,box-shadow .18s}.preference-field select:focus{border-color:#9bb9ef;box-shadow:0 0 0 4px rgba(57,117,220,.10)}.preference-field>span{font-size:10px;color:#929baa}.preference-note{display:flex;align-items:flex-start;gap:9px;margin-top:22px;padding:12px 14px;border-radius:11px;background:#f5f8fd;color:#778397;font-size:11px;line-height:1.55}.preference-note span{color:#6488c6}
 @media(max-width:700px){.topbar{padding:0 14px}.topbar .breadcrumb{display:none}.topbar .head-actions{width:100%;justify-content:flex-end;gap:7px}.locale-shortcut{padding:7px 9px}.preference-grid{grid-template-columns:1fr}.preferences-card{padding:20px}}
+
+
+/* QuotePilot premium silicon-inspired interface */
+:root{--ink:#17191f;--muted:#707783;--line:#e7e9ed;--panel:#fff;--wash:#f5f6f8;--blue:#1769e8;--navy:#171b24;--shadow:0 22px 70px rgba(22,29,42,.075)}
+html,body{background:#f5f6f8;color:#17191f;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;letter-spacing:-.012em}
+.marketing{background:radial-gradient(ellipse at 72% 10%,rgba(218,231,255,.72),transparent 34%),linear-gradient(180deg,#fbfcfe 0%,#f5f6f8 100%)}
+.site-nav{height:78px;padding-left:7vw;padding-right:7vw;background:rgba(250,251,253,.76);backdrop-filter:saturate(180%) blur(24px);border-bottom:1px solid rgba(220,224,231,.7);box-shadow:none}
+.brand{gap:11px;font-size:20px;font-weight:720;letter-spacing:-.055em;color:#17191f}
+.brand-mark{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#2d82ff,#1454c8);color:#fff;box-shadow:0 7px 18px rgba(25,101,220,.22);transform:none}
+.brand-mark svg{width:25px;height:25px}
+.hero{max-width:1480px;padding-top:108px;padding-bottom:108px;gap:6vw}
+.hero h1{font-size:clamp(48px,5.5vw,76px);font-weight:720;letter-spacing:-.078em;line-height:.99;max-width:720px}
+.hero p{font-size:17px;line-height:1.72;color:#626b79;max-width:570px}
+.eyebrow{letter-spacing:.13em;color:#2869c9}
+.button{border-radius:999px;padding:12px 19px;font-size:12px;font-weight:650;box-shadow:none}
+.button.primary{background:linear-gradient(180deg,#2678f2,#145ed4);border:1px solid #1765dc;box-shadow:0 8px 22px rgba(24,102,220,.18)}
+.button.primary:hover{box-shadow:0 12px 26px rgba(24,102,220,.24)}
+.button.ghost{background:rgba(255,255,255,.72);border-color:#e2e6ec}
+.dashboard-preview{border:1px solid rgba(218,224,234,.95);border-radius:23px;padding:23px;background:rgba(255,255,255,.78);backdrop-filter:blur(22px);box-shadow:0 32px 90px rgba(26,43,72,.13)}
+.mini-kpi{background:linear-gradient(145deg,#fbfcfe,#f3f6fa);border:1px solid #edf0f4;border-radius:13px}
+.mini-table{border-radius:13px}
+.section{padding-top:108px;padding-bottom:108px}
+.section.alt{background:rgba(255,255,255,.72);border-top:1px solid rgba(226,230,236,.75);border-bottom:1px solid rgba(226,230,236,.75)}
+.section-heading h2{font-size:clamp(34px,4.2vw,48px);font-weight:690;letter-spacing:-.07em;line-height:1.05}
+.problem-card,.step,.price-card,.panel,.kpi,.preferences-card{border:1px solid rgba(225,229,235,.9);border-radius:18px;box-shadow:0 8px 28px rgba(25,35,52,.035);background:rgba(255,255,255,.88)}
+.problem-card:hover,.step:hover,.price-card:hover,.panel:hover,.kpi:hover{transform:translateY(-2px);box-shadow:0 18px 42px rgba(25,35,52,.075);border-color:#d6deeb}
+.card-icon{border-radius:12px;background:linear-gradient(145deg,#edf4ff,#e4edff);color:#2168d4}
+.workflow-note{background:linear-gradient(135deg,#f0f5ff,#f7f9fc);border:1px solid #e1e9f7;border-radius:15px}
+.footer{background:rgba(255,255,255,.5);padding-top:34px;padding-bottom:34px}
+.app-layout{background:#f5f6f8}
+.sidebar{background:rgba(251,252,254,.92);color:#394252;border-right:1px solid #e5e8ed;backdrop-filter:blur(22px)}
+.sidebar .brand{color:#17191f}.sidebar .brand-mark{background:linear-gradient(145deg,#2d82ff,#1454c8)}
+.side-section{color:#9299a5}.side-link{color:#667080;border-radius:11px}.side-link:hover,.side-link.active{background:#eaf1fd;color:#1d5fc2}.side-link.active{box-shadow:inset 3px 0 0 #2875e8}
+.side-bottom{border-top:1px solid #e8ebf0}.user-card small{color:#87909d}.avatar{background:#e8eef9;color:#315f9f}
+.topbar{background:rgba(255,255,255,.8);backdrop-filter:blur(18px);border-bottom:1px solid #e7e9ed}
+.content{padding-top:42px}.kpi,.panel{background:rgba(255,255,255,.9)}
+.result-head{background:linear-gradient(120deg,#182334,#263e60);border-radius:0 0 20px 20px}
+.field input,.field select,.preference-field select{border-radius:12px;border-color:#e1e5eb}
+.upload-zone{background:linear-gradient(145deg,#fbfdff,#f0f5fd);border-color:#a9c1e8;border-radius:18px}
+.locale-shortcut{background:rgba(255,255,255,.8);border-color:#e5e8ed;color:#5d6674}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:72px;padding-bottom:70px}.dashboard-preview{max-width:760px;width:100%;margin:0 auto}.site-nav{padding-left:20px;padding-right:20px}.nav-links{gap:12px}}
+@media(max-width:700px){.hero{padding:54px 20px 60px}.hero h1{font-size:46px;letter-spacing:-.07em}.section{padding:70px 20px}.section-heading h2{font-size:34px}.site-nav{height:66px}.brand{font-size:18px}.brand-mark{width:31px;height:31px}.sidebar{background:#fbfcfe}}
