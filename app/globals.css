@@ -368,3 +368,35 @@ html,body{background:#f5f6f8;color:#17191f;font-family:-apple-system,BlinkMacSys
 .locale-shortcut{background:rgba(255,255,255,.8);border-color:#e5e8ed;color:#5d6674}
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:72px;padding-bottom:70px}.dashboard-preview{max-width:760px;width:100%;margin:0 auto}.site-nav{padding-left:20px;padding-right:20px}.nav-links{gap:12px}}
 @media(max-width:700px){.hero{padding:54px 20px 60px}.hero h1{font-size:46px;letter-spacing:-.07em}.section{padding:70px 20px}.section-heading h2{font-size:34px}.site-nav{height:66px}.brand{font-size:18px}.brand-mark{width:31px;height:31px}.sidebar{background:#fbfcfe}}
+
+
+/* Product-led hero preview: a real interface composition, not a marketing illustration */
+.qp-product-shot{padding:0 18px 16px;overflow:hidden;transform:translateZ(0);background:linear-gradient(155deg,#fff 0%,#fbfcff 100%)}
+.qp-windowbar{height:34px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #edf0f4;margin:0 -18px 17px;padding:0 17px}
+.qp-windowbar>span{width:7px;height:7px;border-radius:50%;background:#d7dce4}
+.qp-windowbar>span:first-child{background:#f18b82}.qp-windowbar>span:nth-child(2){background:#efc36d}.qp-windowbar>span:nth-child(3){background:#72c68c}
+.qp-windowbar small{margin-left:10px;color:#9aa2ae;font-size:9px;letter-spacing:.02em}.qp-windowbar b{margin-left:auto;color:#a4acb8;font-size:11px}
+.qp-shot-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:16px}
+.qp-overline{font-size:8px;font-weight:800;letter-spacing:.15em;color:#6680a8}
+.qp-shot-head h3{font-size:21px;letter-spacing:-.055em;margin:5px 0 3px;color:#202b3b}
+.qp-shot-head p{font-size:10px;color:#8791a0;margin:0}.qp-shot-head p i{font-style:normal;margin:0 4px;color:#c1c7d0}
+.qp-shot-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:11px}
+.qp-shot-kpis>div{padding:12px 10px;border:1px solid #e9edf3;border-radius:11px;background:linear-gradient(145deg,#fff,#f7f9fc);min-width:0}
+.qp-shot-kpis small{display:block;font-size:7px;letter-spacing:.09em;color:#8993a1;font-weight:800;white-space:nowrap}
+.qp-shot-kpis strong{display:block;font-size:clamp(12px,1.55vw,19px);letter-spacing:-.05em;margin:7px 0 3px;color:#1c293b;white-space:nowrap}
+.qp-shot-kpis em{font-size:8px;color:#7c8796;font-style:normal;white-space:nowrap}.qp-shot-kpis .qp-positive{color:#17805c}.qp-shot-kpis .qp-warning{color:#b87922}
+.qp-chart-card{border:1px solid #e9edf3;border-radius:11px;padding:13px 13px 11px;background:#fff}
+.qp-chart-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px}
+.qp-chart-title b{font-size:10px;color:#344154}.qp-chart-title span{font-size:8px;color:#9aa2ae}
+.qp-bars{display:grid;gap:10px}
+.qp-bar-row{display:grid;grid-template-columns:75px 1fr 43px;gap:8px;align-items:center;font-size:8px;color:#778292}
+.qp-bar-row>div{height:7px;background:#eef1f5;border-radius:99px;overflow:hidden}
+.qp-bar-row>div i{height:100%;display:block;border-radius:99px;background:linear-gradient(90deg,#a9bddc,#7898c8)}
+.qp-bar-row.best>div i{background:linear-gradient(90deg,#4e9a81,#1c8060)}
+.qp-bar-row b{text-align:right;color:#3a4658;font-size:8px}.qp-bar-row.best b{color:#147653}
+.qp-flag{display:flex;align-items:center;gap:9px;margin-top:10px;padding:10px 11px;border:1px solid #f0e5ce;border-radius:10px;background:#fffaf1}
+.qp-flag-icon{width:19px;height:19px;border-radius:7px;display:grid;place-items:center;background:#f8e9c9;color:#a36b17;font-weight:900;font-size:11px}
+.qp-flag>div{display:grid;gap:2px;min-width:0}.qp-flag b{font-size:9px;color:#6e542b}.qp-flag small{font-size:8px;color:#9a8055}.qp-flag>span:last-child{margin-left:auto;font-size:8px;color:#986a24;font-weight:750;white-space:nowrap}
+.qp-shot-foot{display:flex;justify-content:space-between;gap:8px;margin-top:12px;font-size:7px;color:#9aa2ae}
+.qp-shot-foot span:first-child{display:flex;align-items:center;gap:5px}.qp-shot-foot i{width:5px;height:5px;border-radius:50%;background:#26936e}
+@media(max-width:700px){.qp-product-shot{padding-left:12px;padding-right:12px}.qp-windowbar{margin-left:-12px;margin-right:-12px;padding:0 12px}.qp-shot-head h3{font-size:18px}.qp-shot-kpis{gap:5px}.qp-shot-kpis>div{padding:10px 7px}.qp-shot-kpis small{font-size:6px}.qp-shot-kpis em{font-size:7px}.qp-bar-row{grid-template-columns:66px 1fr 39px;gap:6px}.qp-shot-foot{font-size:6px}}
