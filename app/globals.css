@@ -1006,3 +1006,63 @@ body{background:radial-gradient(ellipse at 50% -25%,#12313b 0,transparent 46%),#
 :root[data-theme="light"] .auth-card p,:root[data-theme="light"] .legal-card p{color:#5d7078}
 :root[data-theme="light"] .auth-card .button.primary{background:#087f98!important;color:#fff!important}
 :root[data-theme="light"] .auth-foot{color:#5d7078}
+
+
+/* QuotePilot help centre, subscription matrix and in-product guide */
+.qp-plan-matrix-wrap{margin:42px auto 0;max-width:1200px}
+.qp-plan-matrix-wrap>h2{font-size:22px;margin:0 0 8px}
+.qp-plan-note,.qp-plan-footnote{color:var(--muted);font-size:13px;line-height:1.65}
+.qp-plan-matrix{min-width:760px}
+.qp-plan-matrix th:not(:first-child),.qp-plan-matrix td:not(:first-child){text-align:center;white-space:nowrap}
+.qp-plan-matrix td:first-child{font-weight:600;min-width:210px}
+.qp-plan-matrix tbody tr:nth-child(1),.qp-plan-matrix tbody tr:nth-child(2),.qp-plan-matrix tbody tr:nth-child(3){background:rgba(40,190,214,.055)}
+.qp-plan-footnote{margin:16px 0 20px;padding:14px 16px;border:1px solid var(--line);border-radius:10px}
+.qp-help-page{max-width:1200px}
+.qp-help-search{padding:14px 18px;display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.qp-help-search input{flex:1;min-width:0;border:0!important;background:transparent!important;outline:none}
+.qp-help-search span{font-size:11px;color:var(--muted);white-space:nowrap}
+.qp-help-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.qp-help-article{padding:20px}
+.qp-help-article h2{margin:0 0 10px;font-size:15px}
+.qp-help-article p,.qp-help-contact p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.qp-help-contact{padding:20px;margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.qp-help-contact h2{margin:0 0 7px;font-size:16px}
+.qp-help-disclaimer{font-size:11px;color:var(--muted);line-height:1.6;margin-top:15px}
+.qp-chat-root{position:fixed;right:24px;bottom:24px;z-index:1000;font-family:inherit}
+.qp-chat-launch{height:54px;min-width:54px;padding:0 18px;border:1px solid rgba(75,220,238,.55);border-radius:999px;background:#10252d;color:#e9fbff;box-shadow:0 12px 38px rgba(0,0,0,.28),0 0 22px rgba(75,220,238,.15);font-size:20px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.qp-chat-launch span{font-size:12px}
+.qp-chat-launch:hover{transform:translateY(-3px);box-shadow:0 16px 42px rgba(0,0,0,.3),0 0 28px rgba(75,220,238,.25)}
+.qp-chat-panel{position:absolute;right:0;bottom:68px;width:min(390px,calc(100vw - 28px));height:min(570px,calc(100vh - 120px));background:#10252d;color:#eaf7fa;border:1px solid rgba(89,205,220,.32);border-radius:18px;box-shadow:0 24px 80px rgba(0,0,0,.38);display:flex;flex-direction:column;overflow:hidden}
+.qp-chat-panel>header{padding:16px 18px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.1)}
+.qp-chat-panel>header div{display:flex;flex-direction:column;gap:4px}
+.qp-chat-panel>header b{font-size:14px}
+.qp-chat-panel>header small,.qp-chat-panel footer{font-size:10px;color:#9ab5bd}
+.qp-chat-panel>header button{background:transparent;border:0;color:inherit;font-size:22px;cursor:pointer}
+.qp-chat-messages{padding:16px;flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px}
+.qp-chat-message{max-width:90%;padding:11px 13px;border-radius:12px;font-size:12px;line-height:1.6;white-space:pre-wrap}
+.qp-chat-message.assistant{align-self:flex-start;background:#1a3741;color:#e8f7fa;border:1px solid rgba(100,205,220,.14)}
+.qp-chat-message.user{align-self:flex-end;background:#087f98;color:#fff}
+.qp-chat-suggestions{display:flex;gap:6px;overflow-x:auto;padding:0 12px 12px}
+.qp-chat-suggestions button{white-space:nowrap;background:#17323c;border:1px solid rgba(115,200,214,.25);color:#c9edf2;border-radius:999px;padding:7px 9px;font-size:10px;cursor:pointer}
+.qp-chat-panel form{display:flex;gap:8px;padding:12px;border-top:1px solid rgba(255,255,255,.1)}
+.qp-chat-panel form input{flex:1;min-width:0;background:#0c1d24;border:1px solid #31505a;border-radius:9px;padding:10px;color:#f2fbfd;font:inherit;font-size:12px}
+.qp-chat-panel form button{background:#13a0b8;border:0;border-radius:9px;padding:0 13px;color:#fff;font-size:12px;font-weight:600;cursor:pointer}
+.qp-chat-panel form button:disabled{opacity:.4;cursor:not-allowed}
+.qp-chat-panel footer{text-align:center;padding:0 12px 9px}
+.qp-chat-help-link{background:transparent;border:0;color:#6ddcec;padding:0 12px 13px;text-align:left;font-size:11px;cursor:pointer}
+:root[data-theme="light"] .qp-chat-panel{background:#fff;color:#17313a;border-color:#c8dfe3}
+:root[data-theme="light"] .qp-chat-panel>header{border-color:#e2ecee}
+:root[data-theme="light"] .qp-chat-panel>header small,:root[data-theme="light"] .qp-chat-panel footer{color:#657b83}
+:root[data-theme="light"] .qp-chat-message.assistant{background:#eef7f8;color:#18343d;border-color:#d7e8eb}
+:root[data-theme="light"] .qp-chat-suggestions button{background:#f0f7f8;color:#1b5864;border-color:#cbdfe2}
+:root[data-theme="light"] .qp-chat-panel form{border-color:#e2ecee}
+:root[data-theme="light"] .qp-chat-panel form input{background:#f7fbfc;color:#18343d;border-color:#cbdfe2}
+:root[data-theme="light"] .qp-chat-panel>header button{color:#17313a}
+@media(max-width:700px){
+ .qp-help-grid{grid-template-columns:1fr}
+ .qp-help-contact{align-items:flex-start;flex-direction:column}
+ .qp-help-search{align-items:stretch;flex-direction:column;gap:4px}
+ .qp-chat-root{right:14px;bottom:84px}
+ .qp-chat-panel{bottom:64px}
+ .qp-chat-launch{height:48px;min-width:48px;padding:0 14px}
+}
