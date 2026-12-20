@@ -14,14 +14,14 @@ const money=(n:number)=>`₹${n.toLocaleString("en-IN")}`;
 const nav=["Overview","New Analysis","Analysis History","Suppliers","Settings"];
 
 export default function QuotePilot(){
-  const [path,setPath]=useState(typeof window!=="undefined"?window.location.pathname:"/");
+  const [path,setPath]=useState(typeof window!=="undefined"?(window.location.pathname.replace(/^\/quotepilot_v2(?=\/|$)/,"")||"/"):"/");
   const [demo,setDemo]=useState(true);
   const [analyses,setAnalyses]=useState<Analysis[]>(sampleAnalyses);
   const [toast,setToast]=useState("");
   useEffect(()=>{ const saved=localStorage.getItem("quotepilot-analyses"); if(saved) setAnalyses(JSON.parse(saved)); },[]);
   useEffect(()=>{ if(toast){const t=setTimeout(()=>setToast(""),2800);return()=>clearTimeout(t)}},[toast]);
-  const go=(to:string)=>{history.pushState({},"",to);setPath(to);window.scrollTo(0,0)};
-  useEffect(()=>{const on=()=>setPath(location.pathname);addEventListener("popstate",on);return()=>removeEventListener("popstate",on)},[]);
+  const go=(to:string)=>{history.pushState({},"",`/quotepilot_v2${to}`);setPath(to);window.scrollTo(0,0)};
+  useEffect(()=>{const on=()=>setPath(location.pathname.replace(/^\/quotepilot_v2(?=\/|$)/,"")||"/");addEventListener("popstate",on);return()=>removeEventListener("popstate",on)},[]);
   if(path==="/login"||path==="/signup") return <Auth mode={path.slice(1)} go={go}/>;
   if(path==="/pricing") return <Marketing go={go} pricing/>;
   if(path==="/privacy"||path==="/terms") return <LegalPage kind={path.slice(1) as "privacy"|"terms"} go={go}/>;
