@@ -698,3 +698,31 @@ body{background:var(--wash)}
 @media(max-width:950px){.hero{grid-template-columns:1fr;min-height:0;padding:64px 28px;gap:36px}.dashboard-preview{max-width:100%}}
 @media(max-width:700px){.site-nav{padding:10px 18px;align-items:center}.nav-links{gap:8px}.nav-links>a{display:none}.hero{padding:52px 20px 60px}.hero h1{font-size:39px}.hero p{font-size:15px}.section{padding:60px 20px}.section-heading h2{font-size:30px}.problem-grid,.steps-grid,.pricing-grid,.use-case{grid-template-columns:1fr}.footer{display:grid;grid-template-columns:1fr;padding:28px 20px;gap:16px}.footer>span{grid-column:auto}.content{padding:24px 18px 54px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+
+/* Intentional motion system — restrained, responsive and accessible */
+@keyframes qp-rise-in{from{opacity:0;transform:translate3d(0,22px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+@keyframes qp-soft-float{0%,100%{transform:translate3d(0,0,0) rotate(1.3deg)}50%{transform:translate3d(0,-9px,0) rotate(.7deg)}}
+@keyframes qp-bar-grow{from{transform:scaleX(.08);opacity:.45}to{transform:scaleX(1);opacity:1}}
+@keyframes qp-pulse-dot{0%,100%{box-shadow:0 0 0 0 rgba(20,132,93,.28)}50%{box-shadow:0 0 0 6px rgba(20,132,93,0)}}
+.motion-pending{opacity:0;transform:translate3d(0,22px,0)}
+.motion-in{animation:qp-rise-in .72s cubic-bezier(.2,.7,.2,1) both}
+.marketing .problem-card.motion-in,.marketing .step.motion-in,.app-layout .kpi.motion-in,.app-layout .panel.motion-in{animation-duration:.62s}
+.marketing .problem-card:nth-child(2).motion-in,.marketing .step:nth-child(2).motion-in{animation-delay:.08s}
+.marketing .problem-card:nth-child(3).motion-in,.marketing .step:nth-child(3).motion-in{animation-delay:.16s}
+.marketing .problem-card:nth-child(4).motion-in,.marketing .step:nth-child(4).motion-in{animation-delay:.24s}
+.qp-product-shot{animation:qp-soft-float 8s ease-in-out infinite;transform-origin:50% 55%;will-change:transform}
+.qp-product-shot .qp-bar-row>div i{transform-origin:left center;animation:qp-bar-grow 1.15s cubic-bezier(.2,.7,.2,1) both}
+.qp-product-shot .qp-bar-row:nth-child(2)>div i{animation-delay:.16s}
+.qp-product-shot .qp-bar-row:nth-child(3)>div i{animation-delay:.3s}
+.qp-product-shot .qp-flag{animation:qp-rise-in .7s .42s both}
+.qp-product-shot .qp-shot-foot i{animation:qp-pulse-dot 2.6s ease-in-out infinite}
+.dashboard-preview:not(.qp-product-shot){animation:qp-soft-float 8s ease-in-out infinite}
+.button,.side-link,.nav-links a,.qp-gallery-card{transition:background-color .22s ease,border-color .22s ease,color .22s ease,box-shadow .22s ease,transform .22s ease}
+.button:hover{transform:translateY(-2px)}
+.problem-card,.step,.price-card{transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease}
+.problem-card:hover,.step:hover{transform:translateY(-4px);border-color:#c8d7f2;box-shadow:0 16px 34px rgba(22,38,70,.08)}
+.qp-gallery-track{scroll-behavior:smooth;scroll-snap-type:x mandatory}
+.qp-gallery-card{scroll-snap-align:start}
+.qp-gallery-card:hover{transform:translateY(-5px)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.motion-pending{opacity:1;transform:none}.qp-product-shot,.dashboard-preview:not(.qp-product-shot){animation:none}}
