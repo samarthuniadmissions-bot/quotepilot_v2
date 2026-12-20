@@ -29,10 +29,10 @@ export default function QuotePilot(){
   const go=(to:string)=>{history.pushState({},"",`/quotepilot_v2${to}`);setPath(to);window.scrollTo(0,0)};
   useEffect(()=>{const on=()=>setPath(location.pathname.replace(/^\/quotepilot_v2(?=\/|$)/,"")||"/");addEventListener("popstate",on);return()=>removeEventListener("popstate",on)},[]);
   if(loading)return <div className="qp-preloader"><div className="qp-loader-mark">Q</div><span>QuotePilot</span><i/></div>;
-  if(path==="/login"||path==="/signup") return <Auth mode={path.slice(1)} go={go}/>;
+  if(path==="/login"||path==="/signup") return <><Auth mode={path.slice(1)} go={go}/><HelpChat go={go}/></>;
   if(path==="/pricing") return <><Marketing go={go} pricing theme={theme} setTheme={setTheme}/><HelpChat go={go}/></>;
   if(path==="/help") return <><HelpPage go={go}/><HelpChat go={go}/></>;
-  if(path==="/privacy"||path==="/terms") return <LegalPage kind={path.slice(1) as "privacy"|"terms"} go={go}/>;
+  if(path==="/privacy"||path==="/terms") return <><LegalPage kind={path.slice(1) as "privacy"|"terms"} go={go}/><HelpChat go={go}/></>;
   if(path==="/") return <Marketing go={go} theme={theme} setTheme={setTheme}/>;
   const isNew=path.includes("new-analysis"); const isResult=path.includes("analysis/"); const isHistory=path.includes("history"); const isSuppliers=path.includes("suppliers"); const isSettings=path.includes("settings");
   return <div className="app-layout"><Sidebar path={path} go={go}/><main className="main"><Topbar go={go} theme={theme} setTheme={setTheme}/>{isNew?<NewAnalysis go={go} onSave={(a)=>{const next=[a,...analyses];setAnalyses(next);localStorage.setItem("quotepilot-analyses",JSON.stringify(next));setToast("Demo analysis ready");}}/>:isResult?<Results go={go} analysisId={path.split("/").pop()||""}/>:isHistory?<History analyses={analyses} go={go}/>:isSuppliers?<Suppliers/>:isSettings?<Settings setToast={setToast}/>:<Dashboard analyses={demo?analyses:[]} go={go} demo={demo} setDemo={setDemo}/>}<MobileNav path={path} go={go}/>{toast&&<div className="toast">{toast}</div>}</main><HelpChat go={go}/></div>
