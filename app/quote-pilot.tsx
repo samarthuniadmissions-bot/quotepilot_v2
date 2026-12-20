@@ -76,7 +76,8 @@ function NewAnalysis({go,onSave}:{go:(s:string)=>void;onSave:(a:Analysis)=>void}
     setSaved(true);
     go("/app/analysis/"+id);
   };
-  const downloadTemplate=()=>{const template="supplier,item,quantity,unit_price,tax_percent,freight\nSupplier A,Control panel,2,42000,18,2500\nSupplier B,Control panel,2,39500,18,3200\nSupplier A,Copper cable,100,180,18,800\nSupplier B,Copper cable,100,175,18,1000";const url=URL.createObjectURL(new Blob([template],{type:"text/csv;charset=utf-8"}));const link=document.createElement("a");link.href=url;link.download="quotepilot-supplier-template.csv";link.click();URL.revokeObjectURL(url);};\n  const exportCsv=()=>{
+  const downloadTemplate=()=>{const template="supplier,item,quantity,unit_price,tax_percent,freight\nSupplier A,Control panel,2,42000,18,2500\nSupplier B,Control panel,2,39500,18,3200\nSupplier A,Copper cable,100,180,18,800\nSupplier B,Copper cable,100,175,18,1000";const url=URL.createObjectURL(new Blob([template],{type:"text/csv;charset=utf-8"}));const link=document.createElement("a");link.href=url;link.download="quotepilot-supplier-template.csv";link.click();URL.revokeObjectURL(url);};
+  const exportCsv=()=>{
     const lines=[["Supplier","Total","Line items","Missing items"],...suppliers.map(s=>[s.supplier,s.total.toFixed(2),String(s.itemCount),s.missingItems.join("; ")])];
     const csv=lines.map(line=>line.map(cell=>'"'+String(cell).replace(/"/g,'""')+'"').join(",")).join("\n");
     const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
