@@ -1066,3 +1066,59 @@ body{background:radial-gradient(ellipse at 50% -25%,#12313b 0,transparent 46%),#
  .qp-chat-panel{bottom:64px}
  .qp-chat-launch{height:48px;min-width:48px;padding:0 14px}
 }
+
+
+/* Landing page colour correction: remove washed-out surfaces and restore contrast */
+.marketing{background:#07131a!important;color:#eaf5f8!important}
+.marketing .site-nav{background:rgba(5,16,22,.96)!important;border-bottom:1px solid #203943!important}
+.marketing .hero{background:radial-gradient(ellipse at 78% 28%,rgba(17,119,139,.24),transparent 42%),linear-gradient(135deg,#0a1b23 0%,#07131a 58%,#0b2028 100%)!important;color:#effaff!important}
+.marketing .hero:before{opacity:.24!important;background-image:linear-gradient(rgba(74,205,221,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(74,205,221,.12) 1px,transparent 1px)!important}
+.marketing .hero:after{border-color:rgba(72,217,239,.19)!important;box-shadow:0 0 0 34px rgba(72,217,239,.025),0 0 0 70px rgba(72,217,239,.018)!important}
+.marketing .hero h1{color:#f3fbfd!important;text-shadow:0 2px 24px rgba(0,0,0,.18)}
+.marketing .hero p{color:#a9c0c8!important}
+.marketing .hero-actions .button:not(.primary){background:#142b35!important;color:#d7e9ee!important;border-color:#38535d!important}
+.marketing .hero-actions .button:not(.primary):hover{background:#1b3a45!important;border-color:#54d9e9!important}
+.marketing .hero-actions .button.primary{background:linear-gradient(110deg,#31c6d9,#67e2e9)!important;color:#05212a!important;border-color:#54dce7!important;box-shadow:0 9px 28px rgba(49,198,217,.22)!important}
+.marketing .hero-actions .button.primary:hover{background:linear-gradient(110deg,#55dce8,#8af0ed)!important;box-shadow:0 12px 34px rgba(49,198,217,.3)!important}
+.marketing .dashboard-preview,.marketing .qp-product-shot{background:linear-gradient(145deg,#112c36,#091920)!important;border-color:#31535f!important}
+.marketing .qp-shot-head h3,.marketing .qp-chart-title b,.marketing .qp-flag b{color:#effaff!important}
+.marketing .qp-shot-head p,.marketing .qp-shot-kpis small,.marketing .qp-shot-kpis em,.marketing .qp-chart-title span,.marketing .qp-shot-foot{color:#9bb5bd!important}
+.marketing .qp-shot-kpis>div,.marketing .qp-chart-card{background:rgba(5,19,25,.72)!important;border-color:#29434d!important}
+.marketing .qp-bar-row>div{background:#203c46!important}
+.marketing .qp-bar-row>div i{background:linear-gradient(90deg,#168ca2,#52d7e6)!important}
+.marketing .qp-flag{background:#102b32!important;border-color:#28515a!important}
+.marketing .section{background:#091820!important;color:#eaf5f8!important}
+.marketing .section.alt{background:#0d2029!important}
+.marketing .section-heading h2{color:#f0f9fb!important}
+.marketing .section-heading p,.marketing .problem-card p,.marketing .step p{color:#a7bdc5!important}
+.marketing .problem-card,.marketing .step,.marketing .use-case .panel{background:#102630!important;border-color:#294650!important;color:#eaf5f8!important}
+.marketing .problem-card strong,.marketing .step strong,.marketing .use-case h3{color:#effaff!important}
+.marketing .problem-card .info-detail,.marketing .step .step-detail{color:#9db7c0!important}
+.marketing .case-card{background:linear-gradient(145deg,#12313b,#0b1d25)!important;border:1px solid #31545e!important;color:#eaf5f8!important}
+.marketing .case-card p,.marketing .case-list span{color:#a9c0c8!important}
+.marketing .case-list li{border-color:#294650!important}
+.marketing .insight-list,.marketing .insight{color:#dcecf0!important}
+.marketing .workflow-note{background:#102c34!important;border-color:#28525b!important;color:#c7e0e5!important}
+.marketing .pricing-flow .price-card{background:#102630!important;border-color:#2b4a55!important;color:#edf8fa!important}
+.marketing .pricing-flow .price-card h3,.marketing .pricing-flow .price-card .price{color:#f1fbfd!important}
+.marketing .pricing-flow .price-card .muted,.marketing .pricing-flow .price-card li{color:#aac0c7!important}
+.marketing .pricing-flow .price-card.featured{border-color:#38c5d8!important;box-shadow:0 0 0 1px rgba(56,197,216,.2),0 20px 60px rgba(0,0,0,.22)!important}
+.marketing .pricing-controls{background:#102630!important;border-color:#294650!important}
+.marketing .pricing-label{color:#aac0c7!important}
+.marketing .pricing-next{background:#102630!important;border-color:#294650!important;color:#eaf5f8!important}
+.marketing .pricing-next p{color:#a9c0c8!important}
+.marketing .footer{background:#050f14!important;border-top:1px solid #203943!important;color:#a9c0c8!important}
+.marketing .footer p,.marketing .footer span{color:#8faab3!important}
+.marketing .nav-links{color:#b8cbd1!important}
+.marketing .nav-links a{color:#b8cbd1!important}
+.marketing .nav-links a:hover{color:#5cdeea!important}
+.marketing .nav-links .theme-toggle{color:#e8f8fa!important;background:#102630!important;border-color:#31505a!important}
+.marketing .nav-links .button.ghost{background:#102630!important;color:#e5f4f6!important;border-color:#31505a!important}
+@media(max-width:700px){
+ .marketing .site-nav{background:#06151c!important}
+ .marketing .hero{padding-top:48px!important;background:radial-gradient(ellipse at 80% 12%,rgba(17,119,139,.2),transparent 46%),linear-gradient(160deg,#0a1b23,#07131a 72%)!important}
+ .marketing .hero h1{font-size:clamp(36px,9.5vw,46px)!important;line-height:1.04!important}
+ .marketing .hero p{color:#b3c7cd!important}
+ .marketing .hero-actions .button{min-height:48px!important}
+ .marketing .dashboard-preview{box-shadow:0 22px 55px rgba(0,0,0,.4)!important}
+}
