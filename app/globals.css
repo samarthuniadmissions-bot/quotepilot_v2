@@ -1543,3 +1543,23 @@ h1,h2,h3,h4,.brand,.kpi-value,.price,.qp-chat-panel b{font-family:"Space Grotesk
  .marketing .dashboard-preview,.marketing .hero h1,.marketing .hero p,.marketing .hero-actions,.marketing .section-heading,.marketing .section-heading h2:after{animation:none!important}
  .marketing .problem-card:hover,.marketing .step:hover,.marketing .price-card:hover,.marketing .case-card:hover,.marketing .panel:hover{transform:none!important}
 }
+
+
+/* Fix the light-theme override that made dark-surface headings unreadable */
+:root[data-theme="light"] .marketing .section-heading h2,
+:root[data-theme="light"] .marketing .qp-plan-matrix-wrap h2,
+:root[data-theme="light"] .marketing .use-case h3,
+:root[data-theme="light"] .marketing .panel-head h2{color:#f4f8f6!important}
+:root[data-theme="light"] .marketing .section-heading p,
+:root[data-theme="light"] .marketing .qp-plan-matrix-wrap p{color:#c1ced0!important}
+.marketing .section-heading h2,
+.marketing .qp-plan-matrix-wrap h2,
+.marketing .use-case h3,
+.marketing .panel-head h2{color:#f4f8f6!important}
+.marketing .section-heading p,
+.marketing .qp-plan-matrix-wrap p{color:#c1ced0!important}
+.marketing .section-heading h2:after{background:linear-gradient(90deg,#ff956b,#48d9ef)!important}
+.marketing .section,.marketing .section.alt{border-color:#36515b!important}
+.marketing hr,.marketing .divider,.marketing .section-rule{border-color:#54717b!important;background-color:#54717b!important}
+.marketing .case-list li,.marketing .panel-head{border-color:#3b5660!important}
+.marketing .section-heading h2,.marketing .qp-plan-matrix-wrap h2{ text-shadow:0 2px 18px rgba(72,217,239,.12)!important}
