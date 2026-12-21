@@ -1426,3 +1426,49 @@ h1,h2,h3,h4,.brand,.kpi-value,.price,.qp-chat-panel b{font-family:"Space Grotesk
 :root[data-theme="light"] .qp-chat-panel>header small,:root[data-theme="light"] .qp-chat-panel footer{color:#657278!important}
 :root[data-theme="light"] .qp-chat-message.assistant{color:#34464d!important}
 :root[data-theme="light"] .qp-chat-help-link{color:#ad4e32!important}
+
+
+/* Readability and component-format correction for the marketing sections */
+.marketing .section-heading h2,
+.marketing .qp-plan-matrix-wrap h2{color:#f7f5ef!important;font-family:"DM Sans","Inter",Arial,sans-serif!important;font-weight:650!important;letter-spacing:-.035em!important}
+.marketing .section-heading p,
+.marketing .qp-plan-matrix-wrap>p{color:#b8c5c7!important;font-family:"DM Sans","Inter",Arial,sans-serif!important}
+.marketing .step,.marketing .problem-card{font-family:"DM Sans","Inter",Arial,sans-serif!important}
+.marketing .step strong,.marketing .problem-card strong{color:#25343a!important;font-family:"DM Sans","Inter",Arial,sans-serif!important;font-size:17px!important;font-weight:650!important;letter-spacing:-.02em!important;line-height:1.3!important}
+.marketing .step p,.marketing .problem-card p{color:#53656b!important;font-family:"DM Sans","Inter",Arial,sans-serif!important;font-size:15px!important;line-height:1.65!important}
+.marketing .step-no{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:auto!important;min-width:42px!important;min-height:32px!important;padding:0 10px!important;white-space:nowrap!important;word-break:keep-all!important;overflow-wrap:normal!important;border-radius:8px!important;background:#e9f0f4!important;color:#245b67!important;font:700 12px/1 "DM Sans","Inter",Arial,sans-serif!important;letter-spacing:.06em!important}
+.marketing .step-no:not(:empty){max-width:max-content!important}
+.marketing .problem-card .card-icon{font-family:"DM Sans","Inter",Arial,sans-serif!important;font-weight:700!important}
+.marketing .pricing-controls{background:#1b2b35!important;border:1px solid #40545e!important;box-shadow:none!important;color:#f7f5ef!important}
+.marketing .pricing-label{color:#c4d0cf!important;font:600 11px/1.4 "DM Sans","Inter",Arial,sans-serif!important;letter-spacing:.04em!important;text-transform:none!important}
+.marketing .pricing-controls select{background:#fffdf8!important;color:#24333a!important;border:1px solid #c8c0b5!important;min-height:42px!important;font:500 14px "DM Sans","Inter",Arial,sans-serif!important}
+.marketing .segmented{background:#344751!important;padding:5px!important}
+.marketing .segmented button{color:#e1e8e6!important;font:500 14px "DM Sans","Inter",Arial,sans-serif!important}
+.marketing .segmented button.selected{background:#fffdf8!important;color:#24333a!important}
+.marketing .segmented b{color:#8bd7bd!important;font-size:11px!important}
+.marketing .pricing-next{background:#1b2b35!important;border:1px solid #40545e!important;color:#f7f5ef!important;box-shadow:none!important}
+.marketing .pricing-next strong{color:#f7f5ef!important;font:650 16px "DM Sans","Inter",Arial,sans-serif!important}
+.marketing .pricing-next p{color:#bdc9c8!important;font:400 14px/1.55 "DM Sans","Inter",Arial,sans-serif!important}
+.marketing .pricing-next .step-no{width:44px!important;height:36px!important;min-width:44px!important;min-height:36px!important;padding:0!important;white-space:nowrap!important;overflow-wrap:normal!important;font-size:11px!important;letter-spacing:0!important}
+.marketing .pricing-flow .price-card h3{font-family:"DM Sans","Inter",Arial,sans-serif!important;font-weight:650!important}
+.marketing .pricing-flow .price-card .price{font-family:"DM Sans","Inter",Arial,sans-serif!important;font-weight:750!important;letter-spacing:-.045em!important}
+.marketing .pricing-flow .price-card .detail,.marketing .pricing-flow .price-card li{color:#586970!important;font-family:"DM Sans","Inter",Arial,sans-serif!important}
+.marketing .qp-plan-footnote{font-family:"DM Sans","Inter",Arial,sans-serif!important;line-height:1.65!important}
+.marketing .qp-plan-matrix{font-family:"DM Sans","Inter",Arial,sans-serif!important}
+.marketing .qp-plan-matrix th{font-weight:650!important}
+.marketing .qp-plan-matrix td{line-height:1.5!important}
+:root[data-theme="light"] .marketing .section-heading h2,:root[data-theme="light"] .marketing .qp-plan-matrix-wrap h2{color:#202d34!important}
+:root[data-theme="light"] .marketing .section-heading p,:root[data-theme="light"] .marketing .qp-plan-matrix-wrap>p{color:#59696f!important}
+:root[data-theme="light"] .marketing .pricing-controls,:root[data-theme="light"] .marketing .pricing-next{background:#fffdf8!important;color:#202d34!important;border-color:#ded5c7!important}
+:root[data-theme="light"] .marketing .pricing-next strong{color:#202d34!important}
+:root[data-theme="light"] .marketing .pricing-next p{color:#59696f!important}
+:root[data-theme="light"] .marketing .pricing-label{color:#59696f!important}
+:root[data-theme="light"] .marketing .segmented{background:#e8e2d7!important}
+:root[data-theme="light"] .marketing .segmented button{color:#43535a!important}
+:root[data-theme="light"] .marketing .segmented button.selected{background:#fff!important;color:#202d34!important}
+:root[data-theme="light"] .marketing .step-no{background:#e9f0f4!important;color:#245b67!important}
+@media(max-width:700px){
+ .marketing .step-no{min-width:40px!important;min-height:30px!important;padding:0 9px!important;font-size:11px!important}
+ .marketing .pricing-next{align-items:flex-start!important;flex-wrap:wrap!important}
+ .marketing .pricing-next .button{margin-left:0!important;width:100%!important}
+}
