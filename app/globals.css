@@ -1563,3 +1563,79 @@ h1,h2,h3,h4,.brand,.kpi-value,.price,.qp-chat-panel b{font-family:"Space Grotesk
 .marketing hr,.marketing .divider,.marketing .section-rule{border-color:#54717b!important;background-color:#54717b!important}
 .marketing .case-list li,.marketing .panel-head{border-color:#3b5660!important}
 .marketing .section-heading h2,.marketing .qp-plan-matrix-wrap h2{ text-shadow:0 2px 18px rgba(72,217,239,.12)!important}
+
+
+/* Dashboard KPI contrast + Zoho-inspired clean finance UI */
+:root[data-theme="light"] .app-layout .kpi,
+:root[data-theme="light"] .app-layout .panel,
+:root[data-theme="light"] .app-layout .form-card{
+ background:#ffffff!important;
+ border:1px solid #dce5eb!important;
+ box-shadow:0 3px 14px rgba(25,55,75,.045)!important;
+}
+:root[data-theme="light"] .app-layout .kpi-label,
+:root[data-theme="light"] .app-layout .kpi-label span:first-child{
+ color:#526775!important;
+ font-weight:550!important;
+}
+:root[data-theme="light"] .app-layout .kpi-value{
+ color:#183746!important;
+ -webkit-text-fill-color:#183746!important;
+ opacity:1!important;
+ font-weight:750!important;
+ text-shadow:none!important;
+}
+:root[data-theme="light"] .app-layout .kpi-trend{
+ color:#087f98!important;
+ -webkit-text-fill-color:#087f98!important;
+ font-weight:550!important;
+}
+:root[data-theme="light"] .app-layout .kpi-label span:last-child{
+ color:#6d8591!important;
+}
+:root[data-theme="light"] .app-layout .content-head h1,
+:root[data-theme="light"] .app-layout .panel-head h2,
+:root[data-theme="light"] .app-layout .kpi-value{
+ color:#183746!important;
+}
+:root[data-theme="light"] .app-layout .content-head p,
+:root[data-theme="light"] .app-layout .muted{
+ color:#5b707c!important;
+}
+:root[data-theme="light"] .app-layout .data-table th{
+ background:#edf4f7!important;color:#405b69!important;border-color:#dce5eb!important;
+}
+:root[data-theme="light"] .app-layout .data-table td{
+ color:#263f4b!important;border-color:#e5edf1!important;
+}
+:root[data-theme="light"] .app-layout .panel-head{
+ border-bottom:1px solid #dce5eb!important;
+}
+:root[data-theme="light"] .app-layout .sidebar{
+ background:#153644!important;
+}
+:root[data-theme="light"] .app-layout .side-link.active{
+ background:#214b5a!important;color:#ffffff!important;
+ box-shadow:inset 3px 0 #20b7c9!important;
+}
+:root[data-theme="light"] .app-layout .side-link{color:#c4d7df!important}
+:root[data-theme="light"] .app-layout .side-section{color:#8fb3c0!important}
+:root[data-theme="light"] .app-layout .topbar{
+ background:#ffffff!important;border-color:#dce5eb!important;
+}
+:root[data-theme="light"] .app-layout{
+ background:#f3f7f9!important;color:#183746!important;
+}
+:root[data-theme="light"] .app-layout .kpi{
+ transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease!important;
+}
+:root[data-theme="light"] .app-layout .kpi:hover{
+ transform:translateY(-3px)!important;
+ border-color:#9acbd3!important;
+ box-shadow:0 12px 26px rgba(25,85,105,.10)!important;
+}
+:root[data-theme="dark"] .app-layout .kpi-value{
+ color:#f3fbfd!important;-webkit-text-fill-color:#f3fbfd!important;
+}
+:root[data-theme="dark"] .app-layout .kpi-label{color:#b7cbd2!important}
+:root[data-theme="dark"] .app-layout .kpi-trend{color:#55d7e5!important}
