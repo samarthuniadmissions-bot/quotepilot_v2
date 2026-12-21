@@ -1354,3 +1354,75 @@ h1,h2,h3,h4,.brand,.kpi-value,.price,.qp-chat-panel b{font-family:"Space Grotesk
 :root[data-theme="light"] .qp-chat-panel form{border-color:#ded5c7!important}
 :root[data-theme="light"] .qp-chat-panel form input{background:#fff!important;color:#202d34!important;border-color:#cfc6b9!important}
 @media(max-width:700px){.marketing .hero h1{font-size:clamp(38px,10vw,48px)!important}.marketing .hero{padding:58px 20px 46px!important}.marketing .section{padding:64px 20px!important}}
+
+
+/* Contrast repair for all marketing, pricing, demo and app surfaces */
+.brand{color:#f4f0e8!important;text-decoration:none!important}
+.brand>span:last-child{color:inherit!important}
+.brand-mark{background:#ff956b!important;color:#17232a!important}
+.brand-mark svg{color:#17232a!important}
+.marketing .site-nav .brand{color:#f4f0e8!important}
+.marketing .section-heading h2{color:#fff8ee!important}
+.marketing .section-heading p{color:#c0c9c5!important}
+.marketing .problem-card,.marketing .step,.marketing .use-case .panel,.marketing .case-card,.marketing .pricing-flow .price-card{color:#f4f0e8!important}
+.marketing .problem-card strong,.marketing .step strong,.marketing .case-card h3,.marketing .use-case h3,.marketing .panel-head h2{color:#fff8ee!important}
+.marketing .problem-card p,.marketing .step p,.marketing .case-card p,.marketing .insight-list,.marketing .insight-list span,.marketing .pricing-flow .price-card li{color:#c0c9c5!important}
+.marketing .workflow-note{background:#26372f!important;color:#e8eee5!important;border:1px solid #52685a!important}
+.marketing .workflow-note strong{color:#fff8ee!important}
+.marketing .pricing-controls select,.marketing .pricing-controls option,.marketing select{background:#fffdf8!important;color:#24333a!important;border:1px solid #c9bfb0!important}
+.marketing .pricing-label{color:#d1d8d2!important}
+.marketing .pricing-next,.marketing .pricing-controls{background:#1b2b35!important;color:#f4f0e8!important;border-color:#40545e!important}
+.marketing .pricing-next p{color:#c0c9c5!important}
+.marketing .qp-plan-matrix-wrap h2,.marketing .qp-plan-matrix-wrap p{color:#f4f0e8!important}
+.marketing .qp-plan-footnote{background:#26372f!important;color:#e8eee5!important;border-color:#52685a!important}
+.marketing .qp-plan-matrix th{background:#243842!important;color:#f4f0e8!important}
+.marketing .qp-plan-matrix td{background:#182832!important;color:#e9eee8!important;border-color:#40545e!important}
+.marketing .qp-plan-matrix tbody tr:nth-child(even) td{background:#20323c!important}
+.marketing .qp-plan-matrix td:first-child{color:#fff8ee!important}
+.marketing .footer .brand{color:#f4f0e8!important}
+.marketing .footer-links a,.marketing .footer-links button{color:#c0c9c5!important}
+.marketing .footer-links a:hover,.marketing .footer-links button:hover{color:#ffad89!important}
+.app-layout .brand{color:#f4f0e8!important}
+.app-layout .side-link{color:#c0c9c5!important}
+.app-layout .side-link.active{color:#ffad89!important;background:#26372f!important}
+.app-layout .user-card,.app-layout .user-card b{color:#f4f0e8!important}
+.app-layout .user-card small{color:#aebbb8!important}
+.app-layout .status,.app-layout .pill{color:#e8eee5!important}
+.auth-card .brand,.legal-card .brand{color:#24333a!important}
+.qp-help-article,.qp-help-contact{color:#f4f0e8!important}
+.qp-chat-panel>header b{color:#fff8ee!important}
+.qp-chat-panel>header small,.qp-chat-panel footer{color:#c0c9c5!important}
+.qp-chat-message.assistant{color:#f4f0e8!important}
+.qp-chat-message.user{color:#fff!important}
+.qp-chat-help-link{color:#ffad89!important}
+:root[data-theme="light"] .brand,:root[data-theme="light"] .marketing .site-nav .brand,:root[data-theme="light"] .marketing .footer .brand{color:#202d34!important}
+:root[data-theme="light"] .brand-mark{background:#c95f3d!important;color:#fffdf8!important}
+:root[data-theme="light"] .brand-mark svg{color:#fffdf8!important}
+:root[data-theme="light"] .marketing .section,:root[data-theme="light"] .marketing .section.alt{background:#f4f0e8!important;color:#202d34!important}
+:root[data-theme="light"] .marketing .section-heading h2,:root[data-theme="light"] .marketing .qp-plan-matrix-wrap h2{color:#202d34!important}
+:root[data-theme="light"] .marketing .section-heading p,:root[data-theme="light"] .marketing .qp-plan-note{color:#59696f!important}
+:root[data-theme="light"] .marketing .problem-card,:root[data-theme="light"] .marketing .step,:root[data-theme="light"] .marketing .use-case .panel,:root[data-theme="light"] .marketing .case-card,:root[data-theme="light"] .marketing .pricing-flow .price-card{background:#fffdf8!important;color:#202d34!important;border-color:#ded5c7!important}
+:root[data-theme="light"] .marketing .problem-card strong,:root[data-theme="light"] .marketing .step strong,:root[data-theme="light"] .marketing .case-card h3,:root[data-theme="light"] .marketing .use-case h3,:root[data-theme="light"] .marketing .panel-head h2,:root[data-theme="light"] .marketing .pricing-flow .price-card h3,:root[data-theme="light"] .marketing .pricing-flow .price-card .price{color:#202d34!important}
+:root[data-theme="light"] .marketing .problem-card p,:root[data-theme="light"] .marketing .step p,:root[data-theme="light"] .marketing .case-card p,:root[data-theme="light"] .marketing .insight-list,:root[data-theme="light"] .marketing .insight-list span,:root[data-theme="light"] .marketing .pricing-flow .price-card li{color:#59696f!important}
+:root[data-theme="light"] .marketing .workflow-note{background:#e8eee5!important;color:#35483d!important;border-color:#cbd8c8!important}
+:root[data-theme="light"] .marketing .workflow-note strong{color:#24372d!important}
+:root[data-theme="light"] .marketing .pricing-controls,:root[data-theme="light"] .marketing .pricing-next{background:#fffdf8!important;color:#202d34!important;border-color:#ded5c7!important}
+:root[data-theme="light"] .marketing .pricing-label,:root[data-theme="light"] .marketing .pricing-next p{color:#59696f!important}
+:root[data-theme="light"] .marketing .qp-plan-matrix-wrap h2{color:#202d34!important}
+:root[data-theme="light"] .marketing .qp-plan-matrix-wrap p{color:#59696f!important}
+:root[data-theme="light"] .marketing .qp-plan-footnote{background:#e8eee5!important;color:#35483d!important;border-color:#cbd8c8!important}
+:root[data-theme="light"] .marketing .qp-plan-matrix th{background:#e8e2d7!important;color:#34464d!important}
+:root[data-theme="light"] .marketing .qp-plan-matrix td,:root[data-theme="light"] .marketing .qp-plan-matrix tbody tr:nth-child(even) td{background:#fffdf8!important;color:#34464d!important;border-color:#ded5c7!important}
+:root[data-theme="light"] .marketing .qp-plan-matrix td:first-child{color:#202d34!important}
+:root[data-theme="light"] .marketing .footer .brand{color:#202d34!important}
+:root[data-theme="light"] .marketing .footer-links a,:root[data-theme="light"] .marketing .footer-links button{color:#43535a!important}
+:root[data-theme="light"] .app-layout .brand{color:#202d34!important}
+:root[data-theme="light"] .app-layout .side-link{color:#43535a!important}
+:root[data-theme="light"] .app-layout .side-link.active{color:#ad4e32!important;background:#f0e8dc!important}
+:root[data-theme="light"] .app-layout .user-card,:root[data-theme="light"] .app-layout .user-card b{color:#202d34!important}
+:root[data-theme="light"] .app-layout .user-card small{color:#657278!important}
+:root[data-theme="light"] .auth-card .brand,:root[data-theme="light"] .legal-card .brand{color:#202d34!important}
+:root[data-theme="light"] .qp-chat-panel>header b{color:#202d34!important}
+:root[data-theme="light"] .qp-chat-panel>header small,:root[data-theme="light"] .qp-chat-panel footer{color:#657278!important}
+:root[data-theme="light"] .qp-chat-message.assistant{color:#34464d!important}
+:root[data-theme="light"] .qp-chat-help-link{color:#ad4e32!important}
