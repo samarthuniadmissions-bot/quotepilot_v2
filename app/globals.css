@@ -1472,3 +1472,74 @@ h1,h2,h3,h4,.brand,.kpi-value,.price,.qp-chat-panel b{font-family:"Space Grotesk
  .marketing .pricing-next{align-items:flex-start!important;flex-wrap:wrap!important}
  .marketing .pricing-next .button{margin-left:0!important;width:100%!important}
 }
+
+
+/* FINAL VISIBILITY + LAYOUT PASS */
+.marketing .section-heading h2,
+.marketing .qp-plan-matrix-wrap h2,
+.marketing .use-case h3,
+.marketing .panel-head h2{
+ color:#f4f8f6!important;
+ text-shadow:0 1px 0 rgba(0,0,0,.12)!important;
+}
+.marketing .section-heading p,
+.marketing .qp-plan-matrix-wrap p{color:#c1ced0!important}
+.marketing .section-heading{max-width:760px!important;margin-left:auto!important;margin-right:auto!important}
+.marketing .section-heading h2{font-family:"DM Sans",Inter,sans-serif!important;font-size:clamp(30px,3.5vw,46px)!important;line-height:1.12!important;letter-spacing:-.035em!important;font-weight:700!important;max-width:22ch!important}
+.marketing .section-heading p{font-size:16px!important;line-height:1.65!important;max-width:65ch!important}
+.marketing .step,.marketing .problem-card{min-width:0!important;max-width:100%!important;overflow:hidden!important;box-sizing:border-box!important}
+.marketing .step strong,.marketing .problem-card strong{display:block!important;max-width:100%!important;overflow-wrap:break-word!important}
+.marketing .step p,.marketing .problem-card p{overflow-wrap:anywhere!important}
+.marketing .step-no{display:inline-flex!important;flex:0 0 auto!important;width:max-content!important;min-width:42px!important;max-width:max-content!important;white-space:nowrap!important;word-break:normal!important;overflow-wrap:normal!important;line-height:1!important;padding:9px 11px!important}
+.marketing .pricing-next{display:flex!important;align-items:center!important;gap:16px!important;min-width:0!important;box-sizing:border-box!important}
+.marketing .pricing-next>div{flex:1 1 240px!important;min-width:0!important}
+.marketing .pricing-next .step-no{width:max-content!important;min-width:44px!important;max-width:max-content!important;height:36px!important;white-space:nowrap!important;flex:0 0 auto!important}
+.marketing .pricing-next strong,.marketing .pricing-next p{overflow-wrap:anywhere!important}
+.marketing .pricing-next .button{flex:0 1 auto!important;max-width:100%!important;white-space:normal!important}
+.marketing .qp-shot-kpis>div,.marketing .mini-kpi{min-width:0!important;overflow:hidden!important}
+.marketing .qp-shot-kpis small{color:#52636a!important;font-weight:750!important}
+.marketing .qp-shot-kpis strong{color:#203139!important;font-weight:750!important;letter-spacing:-.035em!important}
+.marketing .qp-shot-kpis em{color:#5d6d73!important}
+.marketing .qp-shot-kpis .qp-positive{color:#167653!important}
+.marketing .qp-shot-kpis .qp-warning{color:#9a641b!important}
+.marketing .mini-kpi strong{color:#203139!important}
+.marketing .qp-product-shot .qp-shot-kpis strong{color:#203139!important}
+.marketing .qp-product-shot .qp-shot-kpis small{color:#52636a!important}
+.marketing .qp-product-shot .qp-shot-kpis em{color:#5d6d73!important}
+.marketing .pricing-flow,.marketing .pricing-grid,.marketing .qp-plan-matrix-wrap,.marketing .use-case{min-width:0!important;max-width:100%!important}
+.marketing .price-card{min-width:0!important;overflow:hidden!important;box-sizing:border-box!important}
+.marketing .price-card .pill{max-width:calc(100% - 32px)!important;white-space:normal!important;text-align:center!important}
+.marketing .qp-plan-matrix-wrap .compare-wrap{max-width:100%!important;overflow-x:auto!important}
+.marketing *{box-sizing:border-box}
+.marketing .problem-card,.marketing .step,.marketing .price-card,.marketing .case-card,.marketing .panel{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease,border-color .3s ease!important}
+.marketing .problem-card:hover,.marketing .step:hover,.marketing .price-card:hover,.marketing .case-card:hover,.marketing .panel:hover{transform:translateY(-7px)!important;box-shadow:0 24px 55px rgba(0,0,0,.25),0 0 0 1px rgba(72,217,239,.22)!important;border-color:#48d9ef!important}
+.marketing .problem-card:nth-child(2),.marketing .step:nth-child(2){transition-delay:60ms!important}
+.marketing .problem-card:nth-child(3),.marketing .step:nth-child(3){transition-delay:120ms!important}
+.marketing .step:nth-child(4){transition-delay:180ms!important}
+.marketing .dashboard-preview{animation:qp-dashboard-drift 8s ease-in-out infinite!important;transform-origin:center!important}
+.marketing .hero h1{animation:qp-title-arrive .8s cubic-bezier(.2,.8,.2,1) both!important}
+.marketing .hero p,.marketing .hero-actions{animation:qp-copy-arrive .9s .12s ease both!important}
+.marketing .section-heading{animation:qp-section-arrive .75s ease both!important}
+.marketing .section-heading h2:after{content:"";display:block;width:54px;height:3px;margin-top:17px;border-radius:4px;background:linear-gradient(90deg,#ff956b,#48d9ef);transform-origin:left;animation:qp-rule-grow .9s .25s both!important}
+@keyframes qp-dashboard-drift{0%,100%{transform:translateY(0) rotate(.3deg)}50%{transform:translateY(-12px) rotate(-.35deg)}}
+@keyframes qp-title-arrive{from{opacity:0;transform:translateY(18px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes qp-copy-arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes qp-section-arrive{from{opacity:.55;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes qp-rule-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(max-width:760px){
+ .marketing .section-heading{margin-left:0!important;margin-right:0!important}
+ .marketing .section-heading h2{font-size:clamp(28px,8vw,36px)!important}
+ .marketing .pricing-next{align-items:flex-start!important;flex-wrap:wrap!important}
+ .marketing .pricing-next>div{flex:1 1 calc(100% - 64px)!important}
+ .marketing .pricing-next .button{flex:1 1 100%!important;width:100%!important;margin-left:0!important}
+ .marketing .steps-grid{grid-template-columns:1fr!important}
+ .marketing .step{padding:22px!important}
+ .marketing .qp-shot-kpis{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .marketing .qp-shot-kpis strong{font-size:clamp(11px,3.3vw,17px)!important;white-space:normal!important;overflow-wrap:anywhere!important}
+}
+:root[data-theme="light"] .marketing .section-heading h2,:root[data-theme="light"] .marketing .qp-plan-matrix-wrap h2,:root[data-theme="light"] .marketing .use-case h3,:root[data-theme="light"] .marketing .panel-head h2{color:#202d34!important}
+:root[data-theme="light"] .marketing .section-heading p,:root[data-theme="light"] .marketing .qp-plan-matrix-wrap p{color:#59696f!important}
+@media(prefers-reduced-motion:reduce){
+ .marketing .dashboard-preview,.marketing .hero h1,.marketing .hero p,.marketing .hero-actions,.marketing .section-heading,.marketing .section-heading h2:after{animation:none!important}
+ .marketing .problem-card:hover,.marketing .step:hover,.marketing .price-card:hover,.marketing .case-card:hover,.marketing .panel:hover{transform:none!important}
+}
