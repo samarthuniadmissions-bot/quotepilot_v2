@@ -1639,3 +1639,84 @@ h1,h2,h3,h4,.brand,.kpi-value,.price,.qp-chat-panel b{font-family:"Space Grotesk
 }
 :root[data-theme="dark"] .app-layout .kpi-label{color:#b7cbd2!important}
 :root[data-theme="dark"] .app-layout .kpi-trend{color:#55d7e5!important}
+
+
+/* QuotePilot contrast system — explicit foregrounds for every surface */
+:root[data-theme="light"] .app-layout{background:#f3f7f9!important;color:#183746!important}
+:root[data-theme="light"] .app-layout .main,
+:root[data-theme="light"] .app-layout .content{color:#183746!important}
+:root[data-theme="light"] .app-layout .content-head h1,
+:root[data-theme="light"] .app-layout .panel-head h2,
+:root[data-theme="light"] .app-layout .empty h2,
+:root[data-theme="light"] .app-layout .form-card h2{color:#183746!important;-webkit-text-fill-color:#183746!important;opacity:1!important}
+:root[data-theme="light"] .app-layout .content-head p,
+:root[data-theme="light"] .app-layout .panel-head span,
+:root[data-theme="light"] .app-layout .kpi-label,
+:root[data-theme="light"] .app-layout .muted{color:#526775!important;-webkit-text-fill-color:#526775!important;opacity:1!important}
+:root[data-theme="light"] .app-layout .kpi,
+:root[data-theme="light"] .app-layout .panel,
+:root[data-theme="light"] .app-layout .form-card{background:#fff!important;color:#183746!important;border-color:#d6e1e7!important}
+:root[data-theme="light"] .app-layout .kpi-value,
+:root[data-theme="light"] .app-layout .kpi .kpi-value{color:#183746!important;-webkit-text-fill-color:#183746!important;opacity:1!important;text-shadow:none!important;font-weight:750!important}
+:root[data-theme="light"] .app-layout .kpi-trend{color:#087f98!important;-webkit-text-fill-color:#087f98!important;opacity:1!important}
+:root[data-theme="light"] .app-layout .data-table th{background:#edf4f7!important;color:#526775!important}
+:root[data-theme="light"] .app-layout .data-table td,
+:root[data-theme="light"] .app-layout .analysis-name{color:#263f4b!important;-webkit-text-fill-color:#263f4b!important}
+:root[data-theme="light"] .app-layout .panel-head{border-bottom-color:#d6e1e7!important}
+:root[data-theme="light"] .app-layout .data-table td{border-bottom-color:#e5edf1!important}
+:root[data-theme="light"] .app-layout .best{color:#087f67!important;-webkit-text-fill-color:#087f67!important}
+:root[data-theme="light"] .app-layout .eyebrow{color:#087f98!important}
+:root[data-theme="light"] .app-layout .chart{background:#fff!important}
+:root[data-theme="light"] .app-layout .chart .bar{background:linear-gradient(180deg,#20b7c9,#087f98)!important}
+
+/* Marketing: keep section titles readable on dark bands; keep cards light */
+:root[data-theme="light"] .marketing .section-heading h2,
+:root[data-theme="light"] .marketing .qp-plan-matrix-wrap h2{color:#f7fafb!important;-webkit-text-fill-color:#f7fafb!important;opacity:1!important}
+:root[data-theme="light"] .marketing .section-heading p,
+:root[data-theme="light"] .marketing .qp-plan-matrix-wrap>p{color:#c6d3d7!important;-webkit-text-fill-color:#c6d3d7!important;opacity:1!important}
+:root[data-theme="light"] .marketing .step,
+:root[data-theme="light"] .marketing .problem-card,
+:root[data-theme="light"] .marketing .price-card,
+:root[data-theme="light"] .marketing .case-card{background:#fff!important;color:#183746!important;border:1px solid #d6e1e7!important;box-shadow:0 8px 24px rgba(18,52,68,.07)!important}
+:root[data-theme="light"] .marketing .step strong,
+:root[data-theme="light"] .marketing .problem-card strong,
+:root[data-theme="light"] .marketing .price-card h3,
+:root[data-theme="light"] .marketing .price-card .price,
+:root[data-theme="light"] .marketing .case-card h3{color:#183746!important;-webkit-text-fill-color:#183746!important;opacity:1!important}
+:root[data-theme="light"] .marketing .step p,
+:root[data-theme="light"] .marketing .problem-card p,
+:root[data-theme="light"] .marketing .price-card li,
+:root[data-theme="light"] .marketing .case-card p{color:#526775!important;-webkit-text-fill-color:#526775!important;opacity:1!important}
+:root[data-theme="light"] .marketing .step-detail,
+:root[data-theme="light"] .marketing .info-detail{color:#657b86!important;-webkit-text-fill-color:#657b86!important}
+:root[data-theme="light"] .marketing .step-no{background:#e7f3f6!important;color:#087f98!important;-webkit-text-fill-color:#087f98!important}
+:root[data-theme="light"] .marketing .qp-product-shot{background:#102a36!important;color:#eaf5f8!important}
+:root[data-theme="light"] .marketing .qp-shot-head h3{color:#f4fafb!important;-webkit-text-fill-color:#f4fafb!important}
+:root[data-theme="light"] .marketing .qp-shot-kpis>div{background:#fff!important;border-color:#d6e1e7!important}
+:root[data-theme="light"] .marketing .qp-shot-kpis small{color:#526775!important;-webkit-text-fill-color:#526775!important}
+:root[data-theme="light"] .marketing .qp-shot-kpis strong{color:#183746!important;-webkit-text-fill-color:#183746!important;opacity:1!important}
+:root[data-theme="light"] .marketing .qp-shot-kpis em{color:#657b86!important;-webkit-text-fill-color:#657b86!important}
+:root[data-theme="light"] .marketing .insight-list,
+:root[data-theme="light"] .marketing .insight{color:#344e5a!important;-webkit-text-fill-color:#344e5a!important}
+:root[data-theme="light"] .marketing .workflow-note{background:#eaf2ed!important;color:#365348!important}
+:root[data-theme="light"] .marketing .workflow-note strong{color:#254638!important}
+:root[data-theme="light"] .marketing .qp-plan-matrix th{background:#eaf1f4!important;color:#344e5a!important}
+:root[data-theme="light"] .marketing .qp-plan-matrix td{background:#fff!important;color:#344e5a!important;border-color:#dce5e9!important}
+
+/* Dark theme has its own explicit foregrounds and surfaces */
+:root[data-theme="dark"] .app-layout .kpi-value,
+:root[data-theme="dark"] .app-layout .content-head h1,
+:root[data-theme="dark"] .app-layout .panel-head h2{color:#f1f7f9!important;-webkit-text-fill-color:#f1f7f9!important;opacity:1!important}
+:root[data-theme="dark"] .app-layout .kpi-label,
+:root[data-theme="dark"] .app-layout .content-head p,
+:root[data-theme="dark"] .app-layout .panel-head span,
+:root[data-theme="dark"] .app-layout .muted{color:#b8cbd2!important;-webkit-text-fill-color:#b8cbd2!important;opacity:1!important}
+:root[data-theme="dark"] .app-layout .kpi-trend{color:#55d7e5!important;-webkit-text-fill-color:#55d7e5!important}
+:root[data-theme="dark"] .marketing .section-heading h2,
+:root[data-theme="dark"] .marketing .qp-plan-matrix-wrap h2{color:#f1f7f9!important;-webkit-text-fill-color:#f1f7f9!important}
+:root[data-theme="dark"] .marketing .section-heading p,
+:root[data-theme="dark"] .marketing .qp-plan-matrix-wrap>p{color:#b8cbd2!important;-webkit-text-fill-color:#b8cbd2!important}
+:root[data-theme="dark"] .marketing .step strong,
+:root[data-theme="dark"] .marketing .problem-card strong{color:#f1f7f9!important;-webkit-text-fill-color:#f1f7f9!important}
+:root[data-theme="dark"] .marketing .step p,
+:root[data-theme="dark"] .marketing .problem-card p{color:#b8cbd2!important;-webkit-text-fill-color:#b8cbd2!important}
